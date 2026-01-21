@@ -69,6 +69,7 @@ El CV está preparado para ser impreso o exportado a PDF:
 ## 🚀 Deploy
 
 El proyecto ha sido desplegado en **Vercel** utilizando el repositorio de GitHub, permitiendo acceder al CV desde cualquier dispositivo y facilitando su entrega y presentación.
+https://0373-ramanvir.vercel.app
 
 ---
 
